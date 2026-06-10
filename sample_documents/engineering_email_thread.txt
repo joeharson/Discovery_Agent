@@ -1,0 +1,13 @@
+From: Alex Dev <alex@company.com>
+To: Infrastructure Team <infra@company.com>
+Date: June 5, 2026
+Subject: Re: Data Pipeline Architecture Questions
+
+Hey team,
+
+Just answering a few questions that came up in the standup. All raw event data from the application is currently dumped into Snowflake. We use standard AWS IAM roles for the authentication layer there. It mostly supports our business intelligence and daily reporting processes. The main entities are just raw JSON event logs and user clickstreams.
+
+Also, someone asked about our CI/CD pipeline. I think we trigger builds in GitHub Actions now? But we might still have a legacy Jenkins server running somewhere under someone's desk for the old marketing site. I honestly have no idea who has the admin credentials for it or if it's even still active. 
+
+Thanks,
+Alex

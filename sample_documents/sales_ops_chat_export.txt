@@ -1,0 +1,4 @@
+[10:02 AM] Sarah (VP Sales): Hey team, reps are complaining they don't see when big contracts get signed. 
+[10:05 AM] David (SalesOps): Yeah, right now the signed PDFs just sit in DocuSign. We have to manually update the Opportunity status in Salesforce to "Closed Won".
+[10:12 AM] Sarah: Can we automate that? And when it hits Closed Won in Salesforce, I want an automatic alert pushed to the #global-sales channel in Slack. 
+[10:15 AM] David: I'll look into it. I know DocuSign has an API, but we might need to build a custom webhook for the Slack notification. I'll open a ticket in Jira for the eng team.

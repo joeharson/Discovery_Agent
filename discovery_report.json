@@ -1,0 +1,373 @@
+{
+    "discovered_systems": [
+        {
+            "name": "Zendesk",
+            "category": "Customer Support",
+            "auth_method": "SSO",
+            "key_entities": [
+                "Customer Profiles",
+                "Support Tickets",
+                "SLA Timers"
+            ],
+            "business_processes": [
+                "Customer Communication",
+                "Issue Triage"
+            ],
+            "criticality": "High",
+            "confidence_score": 100,
+            "flagged_for_review": false,
+            "uncertainty_note": "",
+            "source_document": "Q2_Incident_Post_Mortem.pdf"
+        },
+        {
+            "name": "Jira",
+            "category": "Project Management",
+            "auth_method": "OAuth",
+            "key_entities": [
+                "Epics",
+                "Bug Tickets",
+                "Sprints"
+            ],
+            "business_processes": [
+                "Bug Tracking",
+                "Sprint Management"
+            ],
+            "criticality": "High",
+            "confidence_score": 100,
+            "flagged_for_review": false,
+            "uncertainty_note": "",
+            "source_document": "Q2_Incident_Post_Mortem.pdf"
+        },
+        {
+            "name": "PagerDuty",
+            "category": "Alerting Infrastructure",
+            "auth_method": "Unknown",
+            "key_entities": [],
+            "business_processes": [
+                "Server Alerts"
+            ],
+            "criticality": "Unknown",
+            "confidence_score": 40,
+            "flagged_for_review": true,
+            "uncertainty_note": "The document mentions PagerDuty in passing, with uncertainty about its authentication method and integration with customer support tickets.",
+            "source_document": "Q2_Incident_Post_Mortem.pdf"
+        },
+        {
+            "name": "Okta",
+            "category": "Identity and Access Management",
+            "auth_method": "SSO",
+            "key_entities": [],
+            "business_processes": [
+                "Authentication"
+            ],
+            "criticality": "High",
+            "confidence_score": 100,
+            "flagged_for_review": false,
+            "uncertainty_note": "",
+            "source_document": "Q2_Incident_Post_Mortem.pdf"
+        },
+        {
+            "name": "Snowflake",
+            "category": "Data Warehouse",
+            "auth_method": "AWS IAM",
+            "key_entities": [
+                "Raw JSON event logs",
+                "User clickstreams"
+            ],
+            "business_processes": [
+                "Business Intelligence",
+                "Daily Reporting"
+            ],
+            "criticality": "High",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "engineering_email_thread.txt"
+        },
+        {
+            "name": "GitHub Actions",
+            "category": "CI/CD Pipeline",
+            "auth_method": "Unknown",
+            "key_entities": [
+                "Builds",
+                "Triggers"
+            ],
+            "business_processes": [
+                "Software Development",
+                "Deployment"
+            ],
+            "criticality": "Medium",
+            "confidence_score": 90,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "engineering_email_thread.txt"
+        },
+        {
+            "name": "Jenkins",
+            "category": "CI/CD Pipeline",
+            "auth_method": "Unknown",
+            "key_entities": [
+                "Legacy Marketing Site"
+            ],
+            "business_processes": [
+                "Software Development",
+                "Deployment"
+            ],
+            "criticality": "Low",
+            "confidence_score": 60,
+            "flagged_for_review": true,
+            "uncertainty_note": "The mention of Jenkins is uncertain due to the lack of clear information about its current status and usage.",
+            "source_document": "engineering_email_thread.txt"
+        },
+        {
+            "name": "Workday",
+            "category": "HR Management",
+            "auth_method": "Unknown",
+            "key_entities": [
+                "Employee Profile"
+            ],
+            "business_processes": [
+                "Onboarding"
+            ],
+            "criticality": "High",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "hr_onboarding_process.md"
+        },
+        {
+            "name": "Microsoft Entra ID",
+            "category": "Identity Management",
+            "auth_method": "SSO",
+            "key_entities": [
+                "Master Identity Profile"
+            ],
+            "business_processes": [
+                "Onboarding"
+            ],
+            "criticality": "High",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "hr_onboarding_process.md"
+        },
+        {
+            "name": "Slack",
+            "category": "Communication",
+            "auth_method": "SSO",
+            "key_entities": [
+                "Internal Communications"
+            ],
+            "business_processes": [
+                "Onboarding"
+            ],
+            "criticality": "Medium",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "hr_onboarding_process.md"
+        },
+        {
+            "name": "Zendesk",
+            "category": "Customer Support",
+            "auth_method": "SSO",
+            "key_entities": [
+                "Customer Support Department"
+            ],
+            "business_processes": [
+                "Onboarding"
+            ],
+            "criticality": "Medium",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "hr_onboarding_process.md"
+        },
+        {
+            "name": "Jira",
+            "category": "Project Management",
+            "auth_method": "SSO",
+            "key_entities": [
+                "Engineering/Product Department"
+            ],
+            "business_processes": [
+                "Onboarding"
+            ],
+            "criticality": "Medium",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "hr_onboarding_process.md"
+        },
+        {
+            "name": "Salesforce",
+            "category": "Customer Relationship Management",
+            "auth_method": "Okta SSO",
+            "key_entities": [
+                "Accounts",
+                "Contacts",
+                "Opportunities"
+            ],
+            "business_processes": [
+                "Deal tracking",
+                "Customer interactions"
+            ],
+            "criticality": "High",
+            "confidence_score": 100,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "it_infrastructure_wiki.md"
+        },
+        {
+            "name": "NetSuite",
+            "category": "Enterprise Resource Planning",
+            "auth_method": "SAML 2.0",
+            "key_entities": [
+                "Invoices",
+                "Purchase Orders",
+                "Vendor Records"
+            ],
+            "business_processes": [
+                "Invoicing",
+                "Ledger management",
+                "Vendor payments"
+            ],
+            "criticality": "High",
+            "confidence_score": 100,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "it_infrastructure_wiki.md"
+        },
+        {
+            "name": "Coupa",
+            "category": "Procurement",
+            "auth_method": "OIDC",
+            "key_entities": [
+                "Purchase Approvals"
+            ],
+            "business_processes": [
+                "Purchase Approvals"
+            ],
+            "criticality": "Medium",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "procurement_export_q3.csv"
+        },
+        {
+            "name": "Zendesk",
+            "category": "Customer Support",
+            "auth_method": "Okta SSO",
+            "key_entities": [
+                "Ticketing"
+            ],
+            "business_processes": [
+                "Ticketing"
+            ],
+            "criticality": "High",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "procurement_export_q3.csv"
+        },
+        {
+            "name": "Workday",
+            "category": "HRIS",
+            "auth_method": "SAML",
+            "key_entities": [
+                "Payroll & Onboarding"
+            ],
+            "business_processes": [
+                "Payroll & Onboarding"
+            ],
+            "criticality": "High",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": null,
+            "source_document": "procurement_export_q3.csv"
+        },
+        {
+            "name": "RandomSaaS",
+            "category": "Marketing",
+            "auth_method": "Unknown",
+            "key_entities": [
+                "Email Campaigns"
+            ],
+            "business_processes": [
+                "Email Campaigns"
+            ],
+            "criticality": "Low",
+            "confidence_score": 70,
+            "flagged_for_review": true,
+            "uncertainty_note": "Authentication protocol is not specified (NaN), which may indicate missing or incomplete information.",
+            "source_document": "procurement_export_q3.csv"
+        },
+        {
+            "name": "DocuSign",
+            "category": "Electronic Signature",
+            "auth_method": "Unknown",
+            "key_entities": [
+                "Signed PDFs",
+                "Contracts"
+            ],
+            "business_processes": [
+                "Contract Signing"
+            ],
+            "criticality": "High",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": "",
+            "source_document": "sales_ops_chat_export.txt"
+        },
+        {
+            "name": "Salesforce",
+            "category": "Customer Relationship Management",
+            "auth_method": "Unknown",
+            "key_entities": [
+                "Opportunity status",
+                "Closed Won"
+            ],
+            "business_processes": [
+                "Sales Management"
+            ],
+            "criticality": "High",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": "",
+            "source_document": "sales_ops_chat_export.txt"
+        },
+        {
+            "name": "Slack",
+            "category": "Team Communication",
+            "auth_method": "Unknown",
+            "key_entities": [
+                "#global-sales channel"
+            ],
+            "business_processes": [
+                "Team Notification"
+            ],
+            "criticality": "Medium",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": "",
+            "source_document": "sales_ops_chat_export.txt"
+        },
+        {
+            "name": "Jira",
+            "category": "Issue Tracking",
+            "auth_method": "Unknown",
+            "key_entities": [
+                "Tickets",
+                "Engineering team"
+            ],
+            "business_processes": [
+                "Ticket Management"
+            ],
+            "criticality": "Medium",
+            "confidence_score": 95,
+            "flagged_for_review": false,
+            "uncertainty_note": "",
+            "source_document": "sales_ops_chat_export.txt"
+        }
+    ]
+}

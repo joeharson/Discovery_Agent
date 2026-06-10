@@ -1,0 +1,5 @@
+Vendor Name,System Category,Auth Protocol,Primary Process,Status,Criticality
+Coupa,Procurement,OIDC,Purchase Approvals,Active,Medium
+Zendesk,Customer Support,Okta SSO,Ticketing,Active,High
+Workday,HRIS,SAML,Payroll & Onboarding,Active,High
+RandomSaaS,Marketing,,Email Campaigns,Inactive,Low
