@@ -1,0 +1,39 @@
+{
+  "strategic_automation_goals": [
+    {
+      "use_case_id": "UC-001",
+      "name": "Zero-Touch Employee Onboarding",
+      "description": "When a new employee is added to Workday, their master identity profile should be automatically provisioned in Microsoft Entra ID, and a Slack notification sent to IT.",
+      "frequency": "50 times per month",
+      "criticality": "High"
+    },
+    {
+      "use_case_id": "UC-002",
+      "name": "Automated Deal Won Notifications",
+      "description": "When a contract is signed in DocuSign, the Salesforce Opportunity should automatically update to 'Closed Won', triggering a Slack broadcast.",
+      "frequency": "200 times per month",
+      "criticality": "Medium"
+    },
+    {
+      "use_case_id": "UC-003",
+      "name": "Engineering Bug Sync",
+      "description": "When a high-severity customer ticket is created in Zendesk, it should automatically generate a Bug ticket in Jira.",
+      "frequency": "30 times per month",
+      "criticality": "High"
+    },
+    {
+      "use_case_id": "UC-004",
+      "name": "Automated Vendor Payments",
+      "description": "When a purchase is approved in Coupa, an invoice should be automatically generated and staged for payment in NetSuite.",
+      "frequency": "500 times per month",
+      "criticality": "Critical"
+    },
+    {
+      "use_case_id": "UC-005",
+      "name": "Infrastructure Alerting Sync",
+      "description": "When PagerDuty detects a critical server alert, it should instantly open an emergency ticket in Jira and alert the Engineering channel in Slack.",
+      "frequency": "10 times per month",
+      "criticality": "Critical"
+    }
+  ]
+}

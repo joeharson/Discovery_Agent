@@ -1,0 +1,183 @@
+{
+    "internal_reasoning": "The provided system inventory and strategic automation goals were analyzed to identify the required integrations and potential gaps. Each use case was mapped to the involved systems, and data flows were traced to determine the necessary connections. The criticality, frequency, and downstream use cases blocked were considered to estimate the business impact score and prioritize the integration gaps.",
+    "mapped_use_cases": [
+        {
+            "use_case_id": "UC-001",
+            "systems_involved": [
+                "Workday",
+                "Microsoft Entra ID",
+                "Slack"
+            ],
+            "data_flows": [
+                {
+                    "source_system": "Workday",
+                    "destination_system": "Microsoft Entra ID",
+                    "entity_type": "Employee Profile",
+                    "trigger_event": "New Employee Added"
+                },
+                {
+                    "source_system": "Workday",
+                    "destination_system": "Slack",
+                    "entity_type": "Employee Profile",
+                    "trigger_event": "New Employee Added"
+                }
+            ]
+        },
+        {
+            "use_case_id": "UC-002",
+            "systems_involved": [
+                "DocuSign",
+                "Salesforce",
+                "Slack"
+            ],
+            "data_flows": [
+                {
+                    "source_system": "DocuSign",
+                    "destination_system": "Salesforce",
+                    "entity_type": "Contract",
+                    "trigger_event": "Contract Signed"
+                },
+                {
+                    "source_system": "Salesforce",
+                    "destination_system": "Slack",
+                    "entity_type": "Opportunity",
+                    "trigger_event": "Opportunity Updated to Closed Won"
+                }
+            ]
+        },
+        {
+            "use_case_id": "UC-003",
+            "systems_involved": [
+                "Zendesk",
+                "Jira"
+            ],
+            "data_flows": [
+                {
+                    "source_system": "Zendesk",
+                    "destination_system": "Jira",
+                    "entity_type": "Customer Ticket",
+                    "trigger_event": "High-Severity Ticket Created"
+                }
+            ]
+        },
+        {
+            "use_case_id": "UC-004",
+            "systems_involved": [
+                "Coupa",
+                "NetSuite"
+            ],
+            "data_flows": [
+                {
+                    "source_system": "Coupa",
+                    "destination_system": "NetSuite",
+                    "entity_type": "Purchase Approval",
+                    "trigger_event": "Purchase Approved"
+                }
+            ]
+        },
+        {
+            "use_case_id": "UC-005",
+            "systems_involved": [
+                "PagerDuty",
+                "Jira",
+                "Slack"
+            ],
+            "data_flows": [
+                {
+                    "source_system": "PagerDuty",
+                    "destination_system": "Jira",
+                    "entity_type": "Server Alert",
+                    "trigger_event": "Critical Server Alert Detected"
+                },
+                {
+                    "source_system": "PagerDuty",
+                    "destination_system": "Slack",
+                    "entity_type": "Server Alert",
+                    "trigger_event": "Critical Server Alert Detected"
+                }
+            ]
+        }
+    ],
+    "prioritized_integration_gaps": [
+        {
+            "integration_name": "Workday -> Microsoft Entra ID",
+            "status": "Missing",
+            "estimated_effort": "Medium",
+            "business_impact_score": 80,
+            "downstream_use_cases_blocked": 1,
+            "priority_ranking": "High"
+        },
+        {
+            "integration_name": "DocuSign -> Salesforce",
+            "status": "Missing",
+            "estimated_effort": "Medium",
+            "business_impact_score": 60,
+            "downstream_use_cases_blocked": 1,
+            "priority_ranking": "Medium"
+        },
+        {
+            "integration_name": "Zendesk -> Jira",
+            "status": "Missing",
+            "estimated_effort": "Medium",
+            "business_impact_score": 70,
+            "downstream_use_cases_blocked": 1,
+            "priority_ranking": "Medium"
+        },
+        {
+            "integration_name": "Coupa -> NetSuite",
+            "status": "Missing",
+            "estimated_effort": "Medium",
+            "business_impact_score": 90,
+            "downstream_use_cases_blocked": 1,
+            "priority_ranking": "Critical"
+        },
+        {
+            "integration_name": "PagerDuty -> Jira",
+            "status": "Missing",
+            "estimated_effort": "High",
+            "business_impact_score": 95,
+            "downstream_use_cases_blocked": 1,
+            "priority_ranking": "Critical"
+        },
+        {
+            "integration_name": "PagerDuty -> Slack",
+            "status": "Missing",
+            "estimated_effort": "Low",
+            "business_impact_score": 50,
+            "downstream_use_cases_blocked": 1,
+            "priority_ranking": "Low"
+        }
+    ],
+    "dependency_mapping": [
+        {
+            "statement": "Integration Workday -> Microsoft Entra ID must exist before use case UC-001 can be automated",
+            "blocking_integration": "Workday -> Microsoft Entra ID",
+            "blocked_use_case": "UC-001"
+        },
+        {
+            "statement": "Integration DocuSign -> Salesforce must exist before use case UC-002 can be automated",
+            "blocking_integration": "DocuSign -> Salesforce",
+            "blocked_use_case": "UC-002"
+        },
+        {
+            "statement": "Integration Zendesk -> Jira must exist before use case UC-003 can be automated",
+            "blocking_integration": "Zendesk -> Jira",
+            "blocked_use_case": "UC-003"
+        },
+        {
+            "statement": "Integration Coupa -> NetSuite must exist before use case UC-004 can be automated",
+            "blocking_integration": "Coupa -> NetSuite",
+            "blocked_use_case": "UC-004"
+        },
+        {
+            "statement": "Integration PagerDuty -> Jira must exist before use case UC-005 can be automated",
+            "blocking_integration": "PagerDuty -> Jira",
+            "blocked_use_case": "UC-005"
+        },
+        {
+            "statement": "Integration PagerDuty -> Slack must exist before use case UC-005 can be automated",
+            "blocking_integration": "PagerDuty -> Slack",
+            "blocked_use_case": "UC-005"
+        }
+    ]
+}

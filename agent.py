@@ -7,6 +7,7 @@ from groq import Groq
 from pydantic import ValidationError
 from models import ExtractionResult
 from processor import DocumentProcessor
+from utils import clean_json_string
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
@@ -98,6 +99,8 @@ class DiscoveryAgent:
                 )
                 
                 raw_json = response.choices[0].message.content
+                raw_json = clean_json_string(raw_json)
+
                 
                 # Strict Validation
                 try:
